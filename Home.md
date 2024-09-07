@@ -5,6 +5,17 @@
 #### Santiago Molina - 202112137
 #### François Morales - 202211168
 
+# Entregables
+
+* Documento:[Documento Proyecto ](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Documentos/Documento%20Proyecto.pdf)
+
+* Video:[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
+
+* Notebook Principal:
+
+* Notebook Algoritmo Random Forest:[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
+
+
 ## Mapa de Actores
 
 | **Rol dentro de la empresa**                              | **Tipo de actor**   | **Beneficio**                                                                                                                                                         | **Riesgo**                                                                                                                               |
@@ -21,12 +32,3 @@
 
 
 
-# Entregables
-
-* Documento:[Documento Proyecto ](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Documentos/Documento%20Proyecto.pdf)
-
-* Video:[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
-
-* Notebook Principal:
-
-* Notebook Algoritmo Random Forest:[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
