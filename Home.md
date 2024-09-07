@@ -23,10 +23,10 @@
 
 # # Entregables
 
-***  Documento:**
+***  Documento:***
 
-***  Video:**[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
+***  Video:***[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
 
-***  Notebook Principal:**
+***  Notebook Principal:***
 
-***  Notebook Algoritmo Random Forest:**
+***  Notebook Algoritmo Random Forest:***
