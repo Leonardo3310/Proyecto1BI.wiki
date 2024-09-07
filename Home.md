@@ -21,12 +21,12 @@
 
 
 
-# # Entregables
+# Entregables
 
-***  Documento:***[Documento Proyecto ](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Documentos/Documento%20Proyecto.pdf)
+* Documento:[Documento Proyecto ](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Documentos/Documento%20Proyecto.pdf)
 
-***  Video:***[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
+* Video:[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
 
-***  Notebook Principal:***
+* Notebook Principal:
 
-***  Notebook Algoritmo Random Forest:***[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
+* Notebook Algoritmo Random Forest:[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
