@@ -15,3 +15,14 @@
 | Ingenieros de datos                                         | Soporte Técnico     | Automatizan la actualización y reentrenamiento del modelo, garantizando que esté actualizado con los nuevos conjuntos de datos.                                      | Si la aplicación no se mantiene correctamente, el modelo puede volverse obsoleto y generar resultados inexactos con el tiempo.           |
 | Habitantes locales                                          | Beneficiarios       | Sus opiniones son tomadas en cuenta para mejorar las políticas públicas alineadas con los ODS 3, 4 y 5.                                                              | Si el análisis es defectuoso, sus preocupaciones pueden no ser abordadas de manera efectiva.                                             |
 | Entidades encargadas de los Objetivos de Desarrollo Sostenible (ODS) | Supervisores         | Utilizan los resultados del análisis para monitorear los avances y adecuar estrategias hacia el cumplimiento de los ODS.                                               | La incorrecta interpretación de los resultados puede llevar a una falta de progreso hacia los ODS 3, 4 y 5.                             |
+
+
+
+
+
+
+# # Entregables
+***  Documento:**
+***  Video:**[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
+***  Notebook Principal:**
+***  Notebook Algoritmo Random Forest:**
