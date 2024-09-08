@@ -21,7 +21,9 @@
 
 2.  [Documentos:](https://github.com/Leonardo3310/Proyecto1BI) Aca se encuentra el documento del proyecto y la presentación que se utilizó en el video.
 
-3. [Entendimiento y limpieza:](https://github.com/Leonardo3310/Proyecto1BI/tree/main/EntendimientoYLimpieza) Aca se encuentra el Notebook principal del proyecto.
+3. [Notebook Proyecto:](https://github.com/Leonardo3310/Proyecto1BI/tree/main/EntendimientoYLimpieza) Aca se encuentra el Notebook principal del proyecto.
+
+4. [Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
 
 ## Mapa de Actores
 
