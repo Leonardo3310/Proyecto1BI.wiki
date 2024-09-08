@@ -1,4 +1,3 @@
-# Wiki del proyecto de Inteligencia de negocios :)
 
 # Proyecto 1 - Analitica de textos
 #### Leonardo Rangel - 202215757
