@@ -14,6 +14,7 @@
 * Notebook Principal:
 
 * Notebook Algoritmo Random Forest:[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
+* Predicción: [Predicción.xlsx](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Datos/Prediccion/TestODScat_345_con_predicciones.xlsx)
 
 ## Estructura
 1. [Datos:](https://github.com/Leonardo3310/Proyecto1BI/tree/main/Datos) Aca se encuentran tres carpetas: datos crudos, datos procesados y predicción.
