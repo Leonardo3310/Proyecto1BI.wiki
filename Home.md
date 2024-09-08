@@ -23,7 +23,7 @@
 
 3. [Notebook Proyecto:](https://github.com/Leonardo3310/Proyecto1BI/tree/main/EntendimientoYLimpieza) Aca se encuentra el Notebook principal del proyecto.
 
-4. [Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
+4. [Notebook Random Forest:](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb) Aca se encuentra el notebook que se realiza el algoritmo Random Forest.
 
 ## Mapa de Actores
 
