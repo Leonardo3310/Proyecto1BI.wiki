@@ -11,7 +11,7 @@
 
 * Video:[Proyecto 1 BI- Grupo 34](https://www.youtube.com/watch?v=I6PblKY8N_4)
 
-* Notebook Principal:
+* Notebook Principal:[Notebook Proyecto](https://github.com/Leonardo3310/Proyecto1BI/blob/main/ProyectoBI1.ipynb)
 
 * Notebook Algoritmo Random Forest:[Notebook Random Forest](https://github.com/Leonardo3310/Proyecto1BI/blob/main/AlgoritmoRandomForest/RFLeonardoRangel.ipynb)
 * Predicción: [Predicción.xlsx](https://github.com/Leonardo3310/Proyecto1BI/blob/main/Datos/Prediccion/TestODScat_345_con_predicciones.xlsx)
