@@ -1,5 +1,5 @@
 
-# Proyecto 1 - Analitica de textos
+# Proyecto 1 - Analítica de textos
 #### Leonardo Rangel - 202215757
 #### Santiago Molina - 202112137
 #### François Morales - 202211168
